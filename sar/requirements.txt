@@ -1,0 +1,10 @@
+ultralytics
+sahi
+gradio
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+pandas
+pillow
+numpy
