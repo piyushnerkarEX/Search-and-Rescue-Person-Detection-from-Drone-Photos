@@ -48,6 +48,9 @@ Time per large photo with tiles: 0.74 s on a Colab T4 GPU. On a laptop: TODO.
 ## Error analysis and new photos
 training_report
 
+## Live Link
+https://shepherd-trembl-slot-habitat.trycloudflare.com
+
 ## Limitations
 - The split is random by photo, so similar shots from one flight could be in both train and test.
 - Trained and tested on HERIDAL only.
