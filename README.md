@@ -46,7 +46,7 @@ Missing a person is worse than checking an extra crop. Going to 0.25 on validati
 Time per large photo with tiles: 0.74 s on a Colab T4 GPU. On a laptop: TODO.
 
 ## Error analysis and new photos
-See [training_report.md](training_report.md).
+training_report
 
 ## Limitations
 - The split is random by photo, so similar shots from one flight could be in both train and test.
