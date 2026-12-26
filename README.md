@@ -10,7 +10,7 @@ YOLOv8s fine-tuned to find very small people in drone photos.
 
 API: `curl -F "file=@photo.jpg" "http://localhost:7860/predict?conf=0.15"`
 
-Training and evaluation steps are in [RUN.md](RUN.md).
+Training and evaluation steps are in run.md.
 
 ## Dataset
 HERIDAL, in the modified PASCAL VOC version by Pasi Pyrrö ([Zenodo 5662351](https://zenodo.org/records/5662351)), licence CC BY 3.0.
